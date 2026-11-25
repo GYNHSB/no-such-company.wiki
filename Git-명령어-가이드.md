@@ -84,7 +84,7 @@ git push
 
 1. GitHub 레포에 들어가면 보이는 `Compare & pull request`를 눌러요.
 2. 제목과 본문을 [브랜치 및 PR 규칙](브랜치-및-PR-규칙)대로 써요.
-3. 라벨, Reviewers를 설정하고 `Create pull request`를 눌러요. (작업 중 공유라면 `Create draft pull request`)
+3. 본문 템플릿을 채우고 라벨을 설정한 뒤 `Create pull request`를 눌러요. 리뷰가 필요하면 Reviewers도 지정해요. (작업 중 공유라면 `Create draft pull request`)
 
 ### 7. 리뷰 반영
 
