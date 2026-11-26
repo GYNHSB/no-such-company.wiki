@@ -84,7 +84,7 @@ git push
 
 1. GitHub 레포에 들어가면 보이는 `Compare & pull request`를 눌러요.
 2. 제목과 본문을 [브랜치 및 PR 규칙](브랜치-및-PR-규칙)대로 써요.
-3. 본문 템플릿을 채우고 라벨을 설정한 뒤 `Create pull request`를 눌러요. 리뷰가 필요하면 Reviewers도 지정해요. (작업 중 공유라면 `Create draft pull request`)
+3. 라벨, Reviewers를 설정하고 `Create pull request`를 눌러요. (작업 중 공유라면 `Create draft pull request`)
 
 ### 7. 리뷰 반영
 
@@ -266,6 +266,7 @@ git push --force-with-lease
 
    - 코드 안에 키를 직접 적었다면 파일에서 지운 뒤 `git add 파일이름` 후 `git commit --amend --no-edit`을 해요.
    - 이미 push했다면 마지막에 `git push --force-with-lease`를 해요.
+
 3. **main에 병합까지 됐다면** 바로 PO에게 알려요. 기록 삭제는 레포 설정 작업이라 PO와 상의해서 진행해요.
 
 **예방하기**
